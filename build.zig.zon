@@ -1,0 +1,15 @@
+.{
+    .name = .yap,
+    .version = "0.0.1",
+    .dependencies = .{},
+    .minimum_zig_version = "0.15.2",
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "yap",
+        "yap.zig",
+        "README.md",
+        "LICENSE",
+    },
+    .fingerprint = 0x8882a1173505e473,
+}
